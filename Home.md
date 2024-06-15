@@ -45,4 +45,4 @@ O Active Directory Domain Services (AD DS) é essencial para gerenciar usuários
 
 ---
 
-Esperamos que esta documentação seja útil para você na
+PRÓXIMA SEÇÃO: [Requisitos Mínimos](https://github.com/albertofelipe/windows-server-imp/wiki/1.-Requisitos-M%C3%ADnimos)
