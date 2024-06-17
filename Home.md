@@ -10,10 +10,6 @@
 
 Bem-vindo à documentação completa para configuração do Windows Server. Esta wiki foi criada para fornecer a você todas as informações necessárias para configurar, administrar e manter um servidor Windows de forma eficaz. Se você é um administrador de sistema experiente ou está apenas começando, esta documentação oferece guias passo a passo para cada aspecto crucial do sistema Windows Server.
 
-## Introdução
-
-O Windows Server é um sistema operacional robusto e versátil, projetado para fornecer uma infraestrutura segura e escalável para suas necessidades de rede e gerenciamento de dados. Com recursos avançados para gerenciamento de rede, armazenamento, segurança e virtualização.
-
 ## O que você encontrará nesta documentação
 
 ### 1. Requisitos Mínimos
