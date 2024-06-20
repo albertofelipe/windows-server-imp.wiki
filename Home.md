@@ -4,7 +4,7 @@
 | --- |
 | **Aluno:** Alberto Felipe Monteiro Sena |
 | **Disciplina:** Redes de Computadores II |
-| **Professor:** [Paulo Henrique Barbosa](#) |
+| **Professor:** [Paulo Henrique Barbosa](https://github.com/agenteph) |
 
 # Documentação para Configuração do Windows Server
 
